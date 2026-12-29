@@ -1,6 +1,6 @@
 ### Hi, I'm Leon
 
-Researcher and software engineer at **Queensland University of Technology (QUT)** in Brisbane. I work at the intersection of **deep learning, computer vision, 3D reconstruction, and simulation** — building perception pipelines, digital twins, and remote-operation systems for automated vehicles.
+Research engineer at **Queensland University of Technology (QUT)** in Brisbane. I work on **deep learning, computer vision, 3D reconstruction, and simulation** — building perception pipelines, digital twins, and remote-operation systems for automated vehicles.
 
 ---
 
